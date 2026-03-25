@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق الشات - تواصل مع الأصدقاء</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>💬 غرفة الدردشة</h2>
+            <span id="online-count">🟢 متصل</span>
+        </div>
+        
+        <div class="chat-messages" id="chat-messages">
+            <div class="welcome-message">
+                👋 مرحباً! أرسل رسالة، صورة، أو صوت
+            </div>
+        </div>
+        
+        <div class="chat-input-area">
+            <div class="media-buttons">
+                <button id="image-btn" class="media-btn">🖼️ صورة</button>
+                <button id="audio-btn" class="media-btn">🎤 صوت</button>
+                <input type="file" id="image-input" accept="image/*" style="display: none;">
+                <input type="file" id="audio-input" accept="audio/*" style="display: none;">
+            </div>
+            <div class="message-input-area">
+                <input type="text" id="message-input" placeholder="اكتب رسالتك..." autocomplete="off">
+                <button id="send-btn">📤 إرسال</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
